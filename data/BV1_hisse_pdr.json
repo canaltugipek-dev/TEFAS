@@ -1,6 +1,6 @@
 {
   "kod": "BV1",
-  "guncelleme": "2026-11-23T19:13:25Z",
+  "guncelleme": "2026-11-30T20:06:03Z",
   "kaynak_tefas": true,
   "unvan": "BV PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FON (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/bv1-bv-portfoy-birinci-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -10,17 +10,8 @@
       "oran": 80.0
     }
   ],
-  "hisseler": [
-    {
-      "ticker": "BIMAS",
-      "ad": "",
-      "agirlik": 4.12
-    }
-  ],
-  "hisse_durumu": "ok",
-  "hisse_mesaj": "1 hisse satırı okundu.",
-  "kap_rapor_tarihi": "02.09.2026 18:03:09",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddd01a06243ae3d1fc4",
-  "kap_son_kontrol_iso": "2026-11-23T19:13:25Z",
-  "kap_son_kontrol_tip": "pdr_guncellendi"
+  "hisseler": [],
+  "hisse_durumu": "bulunamadi",
+  "hisse_mesaj": "KAP fon kimliği bulunamadı.",
+  "kap_rapor_tarihi": null
 }
