@@ -2,34 +2,14 @@
   "fon_kodu": "AHI",
   "fon_unvan": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
   "fontip": "YAT",
-  "baslangic": "2021-12-01",
-  "bitis": "2026-11-30",
+  "baslangic": "2021-12-03",
+  "bitis": "2026-12-02",
   "kaynak": "https://fundturkey.com.tr",
   "kayit_sayisi": 1257,
   "gun_kapsami": 1825,
   "durum_panel": "tam",
   "neden": null,
   "veri": [
-    {
-      "TARIH": "1638316800000",
-      "FONKODU": "AHI",
-      "FONUNVAN": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
-      "FIYAT": 2.996748,
-      "TEDPAYSAYISI": null,
-      "KISISAYISI": null,
-      "PORTFOYBUYUKLUK": null,
-      "BilFiyat": "-"
-    },
-    {
-      "TARIH": "1638403200000",
-      "FONKODU": "AHI",
-      "FONUNVAN": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
-      "FIYAT": 3.075637,
-      "TEDPAYSAYISI": null,
-      "KISISAYISI": null,
-      "PORTFOYBUYUKLUK": null,
-      "BilFiyat": "-"
-    },
     {
       "TARIH": "1638489600000",
       "FONKODU": "AHI",
@@ -12575,6 +12555,26 @@
       "FONKODU": "AHI",
       "FONUNVAN": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
       "FIYAT": 30.406806,
+      "TEDPAYSAYISI": null,
+      "KISISAYISI": null,
+      "PORTFOYBUYUKLUK": null,
+      "BilFiyat": "-"
+    },
+    {
+      "TARIH": "1796083200000",
+      "FONKODU": "AHI",
+      "FONUNVAN": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
+      "FIYAT": 30.272062,
+      "TEDPAYSAYISI": null,
+      "KISISAYISI": null,
+      "PORTFOYBUYUKLUK": null,
+      "BilFiyat": "-"
+    },
+    {
+      "TARIH": "1796169600000",
+      "FONKODU": "AHI",
+      "FONUNVAN": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
+      "FIYAT": 30.615805,
       "TEDPAYSAYISI": null,
       "KISISAYISI": null,
       "PORTFOYBUYUKLUK": null,
