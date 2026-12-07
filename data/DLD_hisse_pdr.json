@@ -1,6 +1,6 @@
 {
   "kod": "DLD",
-  "guncelleme": "2026-11-16T16:52:57Z",
+  "guncelleme": "2026-12-07T20:46:06Z",
   "kaynak_tefas": true,
   "unvan": "DENİZ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/dld-deniz-portfoy-surdurulebilirlik-hisse-senedi-fonu-hisse-senedi-yogun-fon",
@@ -14,13 +14,13 @@
     {
       "ticker": "AKBNK",
       "ad": "",
-      "agirlik": 6.04
+      "agirlik": 5.5
     }
   ],
   "hisse_durumu": "ok",
   "hisse_mesaj": "1 hisse satırı okundu.",
-  "kap_rapor_tarihi": "02.11.2026 17:24:27",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a19bf4c1892df2",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:15Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "kap_rapor_tarihi": "07.12.2026 11:00:45",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a240472ec8761f",
+  "kap_son_kontrol_iso": "2026-12-07T20:46:06Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

@@ -1,6 +1,6 @@
 {
   "kod": "HVZ",
-  "guncelleme": "2026-11-16T17:01:43Z",
+  "guncelleme": "2026-12-07T20:50:03Z",
   "kaynak_tefas": true,
   "unvan": "ALLBATROSS PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/hvz-allbatross-portfoy-birinci-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -14,13 +14,13 @@
     {
       "ticker": "AKSGY",
       "ad": "",
-      "agirlik": 3.77
+      "agirlik": 3.78
     }
   ],
   "hisse_durumu": "ok",
   "hisse_mesaj": "1 hisse satırı okundu.",
-  "kap_rapor_tarihi": "04.11.2026 14:11:54",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1a62985252f6c",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:54Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "kap_rapor_tarihi": "02.12.2026 17:16:50",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a236f1e3983b0a",
+  "kap_son_kontrol_iso": "2026-12-07T20:50:03Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

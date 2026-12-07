@@ -1,12 +1,197 @@
 {
   "kod": "ST1",
-  "guncelleme": "2026-11-30T20:12:10Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-07T21:01:17Z",
+  "kaynak_tefas": true,
+  "unvan": "STRATEJİ PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/st1-strateji-portfoy-birinci-hisse-senedi-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "REYSA",
+      "ad": "",
+      "agirlik": 18.6
+    },
+    {
+      "ticker": "RYGYO",
+      "ad": "",
+      "agirlik": 18.6
+    },
+    {
+      "ticker": "ISCTR",
+      "ad": "",
+      "agirlik": 8.51
+    },
+    {
+      "ticker": "HTTBT",
+      "ad": "",
+      "agirlik": 8.26
+    },
+    {
+      "ticker": "KLKIM",
+      "ad": "",
+      "agirlik": 5.63
+    },
+    {
+      "ticker": "KMPUR",
+      "ad": "",
+      "agirlik": 5.08
+    },
+    {
+      "ticker": "TAVHL",
+      "ad": "",
+      "agirlik": 4.98
+    },
+    {
+      "ticker": "GLYHO",
+      "ad": "",
+      "agirlik": 4.2
+    },
+    {
+      "ticker": "ANHYT",
+      "ad": "",
+      "agirlik": 4.02
+    },
+    {
+      "ticker": "GLCVY",
+      "ad": "",
+      "agirlik": 3.77
+    },
+    {
+      "ticker": "MAVI",
+      "ad": "",
+      "agirlik": 3.67
+    },
+    {
+      "ticker": "NTHOL",
+      "ad": "",
+      "agirlik": 3.52
+    },
+    {
+      "ticker": "DESA",
+      "ad": "",
+      "agirlik": 3.39
+    },
+    {
+      "ticker": "BALSU",
+      "ad": "",
+      "agirlik": 3.14
+    },
+    {
+      "ticker": "ISFIN",
+      "ad": "",
+      "agirlik": 3.08
+    },
+    {
+      "ticker": "MPARK",
+      "ad": "",
+      "agirlik": 3.02
+    },
+    {
+      "ticker": "DEVA",
+      "ad": "",
+      "agirlik": 3.0
+    },
+    {
+      "ticker": "BERA",
+      "ad": "",
+      "agirlik": 2.95
+    },
+    {
+      "ticker": "KRDMD",
+      "ad": "",
+      "agirlik": 2.92
+    },
+    {
+      "ticker": "AKSGY",
+      "ad": "",
+      "agirlik": 2.88
+    },
+    {
+      "ticker": "EUPWR",
+      "ad": "",
+      "agirlik": 2.77
+    },
+    {
+      "ticker": "GUBRF",
+      "ad": "",
+      "agirlik": 2.45
+    },
+    {
+      "ticker": "MNDRS",
+      "ad": "",
+      "agirlik": 2.4
+    },
+    {
+      "ticker": "POLHO",
+      "ad": "",
+      "agirlik": 2.25
+    },
+    {
+      "ticker": "GWIND",
+      "ad": "",
+      "agirlik": 2.24
+    },
+    {
+      "ticker": "ONRYT",
+      "ad": "",
+      "agirlik": 2.13
+    },
+    {
+      "ticker": "UNLU",
+      "ad": "",
+      "agirlik": 1.99
+    },
+    {
+      "ticker": "ASELS",
+      "ad": "",
+      "agirlik": 1.89
+    },
+    {
+      "ticker": "MEGMT",
+      "ad": "",
+      "agirlik": 1.76
+    },
+    {
+      "ticker": "TRCAS",
+      "ad": "",
+      "agirlik": 1.64
+    },
+    {
+      "ticker": "AKSA",
+      "ad": "",
+      "agirlik": 1.07
+    },
+    {
+      "ticker": "PGSUS",
+      "ad": "",
+      "agirlik": 0.984
+    },
+    {
+      "ticker": "KAREL",
+      "ad": "",
+      "agirlik": 0.76
+    },
+    {
+      "ticker": "MARMR",
+      "ad": "",
+      "agirlik": 0.74
+    },
+    {
+      "ticker": "KRONT",
+      "ad": "",
+      "agirlik": 0.71
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "35 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 15:25:09",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a236b62a802ff3",
+  "kaynak_pdr_ocr": true,
+  "kap_son_kontrol_iso": "2026-12-07T21:01:17Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

@@ -1,6 +1,6 @@
 {
   "kod": "YHZ",
-  "guncelleme": "2026-11-30T20:14:15Z",
+  "guncelleme": "2026-12-07T21:05:57Z",
   "kaynak_tefas": true,
   "unvan": "YAPI KREDİ PORTFÖY BIST TEKNOLOJİ AĞIRLIK SINIRLAMALI ENDEKSİ HİSSE SENEDİ FONU ( HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/yhz-yapi-kredi-portfoy-bist-teknoloji-agirlik-sinirlamali-endeksi-hisse-senedi-fonu-hisse-senedi-yogun-fon",
@@ -14,97 +14,97 @@
     {
       "ticker": "ASELS",
       "ad": "",
-      "agirlik": 30.56
+      "agirlik": 27.79
     },
     {
       "ticker": "ARDYZ",
       "ad": "",
-      "agirlik": 8.9
+      "agirlik": 8.47
     },
     {
       "ticker": "INDES",
       "ad": "",
-      "agirlik": 6.73
+      "agirlik": 5.69
     },
     {
       "ticker": "LOGO",
       "ad": "",
-      "agirlik": 4.41
+      "agirlik": 5.55
     },
     {
       "ticker": "MIATK",
       "ad": "",
-      "agirlik": 3.78
-    },
-    {
-      "ticker": "NETCD",
-      "ad": "",
-      "agirlik": 2.9
+      "agirlik": 3.6
     },
     {
       "ticker": "FORTE",
       "ad": "",
-      "agirlik": 2.21
+      "agirlik": 3.46
     },
     {
-      "ticker": "PATEK",
+      "ticker": "NETCD",
       "ad": "",
-      "agirlik": 1.95
-    },
-    {
-      "ticker": "HTTBT",
-      "ad": "",
-      "agirlik": 1.84
-    },
-    {
-      "ticker": "ATATP",
-      "ad": "",
-      "agirlik": 1.6
+      "agirlik": 3.44
     },
     {
       "ticker": "FONET",
       "ad": "",
-      "agirlik": 1.53
+      "agirlik": 3.26
+    },
+    {
+      "ticker": "PATEK",
+      "ad": "",
+      "agirlik": 2.28
+    },
+    {
+      "ticker": "HTTBT",
+      "ad": "",
+      "agirlik": 1.8
+    },
+    {
+      "ticker": "ATATP",
+      "ad": "",
+      "agirlik": 1.42
     },
     {
       "ticker": "ALTNY",
       "ad": "",
-      "agirlik": 1.11
-    },
-    {
-      "ticker": "SDTTR",
-      "ad": "",
-      "agirlik": 1.09
+      "agirlik": 1.2
     },
     {
       "ticker": "ESCOM",
       "ad": "",
-      "agirlik": 1.08
+      "agirlik": 1.06
+    },
+    {
+      "ticker": "MOBTL",
+      "ad": "",
+      "agirlik": 1.03
     },
     {
       "ticker": "MCARD",
+      "ad": "",
+      "agirlik": 0.98
+    },
+    {
+      "ticker": "SDTTR",
       "ad": "",
       "agirlik": 0.94
     },
     {
       "ticker": "KRONT",
       "ad": "",
-      "agirlik": 0.92
+      "agirlik": 0.89
     },
     {
       "ticker": "DOFRB",
       "ad": "",
-      "agirlik": 0.89
-    },
-    {
-      "ticker": "MOBTL",
-      "ad": "",
-      "agirlik": 0.88
+      "agirlik": 0.85
     },
     {
       "ticker": "KAREL",
       "ad": "",
-      "agirlik": 0.8
+      "agirlik": 0.77
     },
     {
       "ticker": "MTRKS",
@@ -112,39 +112,44 @@
       "agirlik": 0.69
     },
     {
-      "ticker": "NETAS",
-      "ad": "",
-      "agirlik": 0.68
-    },
-    {
       "ticker": "KFEIN",
       "ad": "",
-      "agirlik": 0.64
+      "agirlik": 0.65
     },
     {
-      "ticker": "EMPAE",
+      "ticker": "PENTA",
+      "ad": "",
+      "agirlik": 0.63
+    },
+    {
+      "ticker": "PAPIL",
       "ad": "",
       "agirlik": 0.61
     },
     {
       "ticker": "ALCTL",
       "ad": "",
-      "agirlik": 0.54
+      "agirlik": 0.6
     },
     {
-      "ticker": "PAPIL",
+      "ticker": "EMPAE",
       "ad": "",
-      "agirlik": 0.54
+      "agirlik": 0.59
     },
     {
-      "ticker": "PENTA",
+      "ticker": "NETAS",
       "ad": "",
-      "agirlik": 0.53
+      "agirlik": 0.54
     },
     {
       "ticker": "VBTYZ",
       "ad": "",
-      "agirlik": 0.4
+      "agirlik": 0.37
+    },
+    {
+      "ticker": "PKART",
+      "ad": "",
+      "agirlik": 0.35
     },
     {
       "ticker": "LINK",
@@ -154,32 +159,27 @@
     {
       "ticker": "ONRYT",
       "ad": "",
-      "agirlik": 0.3
+      "agirlik": 0.32
     },
     {
       "ticker": "INGRM",
       "ad": "",
-      "agirlik": 0.28
+      "agirlik": 0.3
     },
     {
-      "ticker": "PKART",
+      "ticker": "SMART",
       "ad": "",
-      "agirlik": 0.27
+      "agirlik": 0.29
+    },
+    {
+      "ticker": "EDATA",
+      "ad": "",
+      "agirlik": 0.22
     },
     {
       "ticker": "DGATE",
       "ad": "",
-      "agirlik": 0.26
-    },
-    {
-      "ticker": "MACKO",
-      "ad": "",
-      "agirlik": 0.26
-    },
-    {
-      "ticker": "REEDR",
-      "ad": "",
-      "agirlik": 0.2
+      "agirlik": 0.21
     },
     {
       "ticker": "ARENA",
@@ -187,14 +187,14 @@
       "agirlik": 0.18
     },
     {
-      "ticker": "EDATA",
+      "ticker": "MACKO",
       "ad": "",
-      "agirlik": 0.16
+      "agirlik": 0.18
     },
     {
-      "ticker": "SMART",
+      "ticker": "REEDR",
       "ad": "",
-      "agirlik": 0.16
+      "agirlik": 0.18
     },
     {
       "ticker": "DESPC",
@@ -204,13 +204,13 @@
     {
       "ticker": "OBASE",
       "ad": "",
-      "agirlik": 0.12
+      "agirlik": 0.13
     }
   ],
   "hisse_durumu": "ok",
   "hisse_mesaj": "39 hisse satırı okundu.",
-  "kap_rapor_tarihi": "09.11.2026 11:37:14",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1b15aff690b5a",
-  "kap_son_kontrol_iso": "2026-11-30T20:14:15Z",
+  "kap_rapor_tarihi": "07.12.2026 15:35:58",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a25037c4883b2d",
+  "kap_son_kontrol_iso": "2026-12-07T21:05:57Z",
   "kap_son_kontrol_tip": "pdr_guncellendi"
 }

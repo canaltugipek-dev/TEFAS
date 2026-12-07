@@ -1,6 +1,6 @@
 {
   "kod": "FUA",
-  "guncelleme": "2026-11-16T16:54:49Z",
+  "guncelleme": "2026-12-07T20:47:42Z",
   "kaynak_tefas": true,
   "unvan": "AK PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/fua-ak-portfoy-ihracatci-sirketler-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -12,110 +12,110 @@
   ],
   "hisseler": [
     {
-      "ticker": "ASELS",
+      "ticker": "TUPRS",
       "ad": "",
-      "agirlik": 10.01
+      "agirlik": 9.78
     },
     {
-      "ticker": "TUPRS",
+      "ticker": "ASELS",
       "ad": "",
       "agirlik": 9.34
     },
     {
       "ticker": "TOASO",
       "ad": "",
-      "agirlik": 6.96
-    },
-    {
-      "ticker": "TATGD",
-      "ad": "",
-      "agirlik": 4.61
-    },
-    {
-      "ticker": "TAVHL",
-      "ad": "",
-      "agirlik": 4.53
-    },
-    {
-      "ticker": "THYAO",
-      "ad": "",
-      "agirlik": 4.24
-    },
-    {
-      "ticker": "CIMSA",
-      "ad": "",
-      "agirlik": 4.01
+      "agirlik": 7.93
     },
     {
       "ticker": "KCAER",
       "ad": "",
-      "agirlik": 3.97
+      "agirlik": 4.58
     },
     {
-      "ticker": "SISE",
+      "ticker": "TAVHL",
       "ad": "",
-      "agirlik": 3.96
+      "agirlik": 4.5
+    },
+    {
+      "ticker": "THYAO",
+      "ad": "",
+      "agirlik": 4.34
+    },
+    {
+      "ticker": "TATGD",
+      "ad": "",
+      "agirlik": 4.23
     },
     {
       "ticker": "EREGL",
       "ad": "",
-      "agirlik": 3.67
+      "agirlik": 3.85
+    },
+    {
+      "ticker": "CIMSA",
+      "ad": "",
+      "agirlik": 3.73
+    },
+    {
+      "ticker": "SISE",
+      "ad": "",
+      "agirlik": 3.71
     },
     {
       "ticker": "MEGMT",
       "ad": "",
-      "agirlik": 3.05
+      "agirlik": 3.5
     },
     {
       "ticker": "BRISA",
       "ad": "",
-      "agirlik": 2.69
-    },
-    {
-      "ticker": "FROTO",
-      "ad": "",
-      "agirlik": 2.29
-    },
-    {
-      "ticker": "KORDS",
-      "ad": "",
-      "agirlik": 1.9
+      "agirlik": 2.75
     },
     {
       "ticker": "BRSAN",
       "ad": "",
-      "agirlik": 1.32
+      "agirlik": 2.64
+    },
+    {
+      "ticker": "FROTO",
+      "ad": "",
+      "agirlik": 2.28
+    },
+    {
+      "ticker": "KORDS",
+      "ad": "",
+      "agirlik": 1.63
     },
     {
       "ticker": "SARKY",
       "ad": "",
-      "agirlik": 0.93
-    },
-    {
-      "ticker": "KMPUR",
-      "ad": "",
-      "agirlik": 0.67
-    },
-    {
-      "ticker": "PETKM",
-      "ad": "",
-      "agirlik": 0.67
+      "agirlik": 0.79
     },
     {
       "ticker": "AEFES",
       "ad": "",
-      "agirlik": 0.64
+      "agirlik": 0.59
+    },
+    {
+      "ticker": "KMPUR",
+      "ad": "",
+      "agirlik": 0.59
+    },
+    {
+      "ticker": "PETKM",
+      "ad": "",
+      "agirlik": 0.59
     },
     {
       "ticker": "CEMTS",
       "ad": "",
-      "agirlik": 0.61
+      "agirlik": 0.57
     }
   ],
   "hisse_durumu": "ok",
   "hisse_mesaj": "20 hisse satırı okundu.",
-  "kap_rapor_tarihi": "04.11.2026 17:22:54",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1a6eec3f64322",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:26Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "kap_rapor_tarihi": "02.12.2026 17:01:55",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca1fcb99501a2370a3ed8406c",
+  "kap_son_kontrol_iso": "2026-12-07T20:47:42Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

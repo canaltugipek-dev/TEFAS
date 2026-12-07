@@ -1,6 +1,6 @@
 {
   "kod": "VAY",
-  "guncelleme": "2026-11-30T20:13:42Z",
+  "guncelleme": "2026-12-07T21:04:20Z",
   "kaynak_tefas": true,
   "unvan": "AK PORTFÖY DEĞER ODAKLI 100 ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/vay-ak-portfoy-deger-odakli-100-sirketleri-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -12,90 +12,85 @@
   ],
   "hisseler": [
     {
-      "ticker": "AKBNK",
-      "ad": "",
-      "agirlik": 8.73
-    },
-    {
       "ticker": "THYAO",
       "ad": "",
-      "agirlik": 6.94
+      "agirlik": 8.64
+    },
+    {
+      "ticker": "AKBNK",
+      "ad": "",
+      "agirlik": 8.19
     },
     {
       "ticker": "TCELL",
       "ad": "",
-      "agirlik": 5.94
-    },
-    {
-      "ticker": "GLYHO",
-      "ad": "",
-      "agirlik": 4.62
+      "agirlik": 5.32
     },
     {
       "ticker": "KCHOL",
       "ad": "",
-      "agirlik": 4.42
-    },
-    {
-      "ticker": "INDES",
-      "ad": "",
-      "agirlik": 4.39
+      "agirlik": 4.51
     },
     {
       "ticker": "TATGD",
       "ad": "",
-      "agirlik": 4.01
+      "agirlik": 4.36
     },
     {
       "ticker": "EKGYO",
       "ad": "",
-      "agirlik": 3.25
+      "agirlik": 4.18
+    },
+    {
+      "ticker": "GLYHO",
+      "ad": "",
+      "agirlik": 3.95
     },
     {
       "ticker": "AKSGY",
       "ad": "",
-      "agirlik": 2.44
+      "agirlik": 3.18
+    },
+    {
+      "ticker": "INDES",
+      "ad": "",
+      "agirlik": 3.08
     },
     {
       "ticker": "SISE",
       "ad": "",
-      "agirlik": 2.19
+      "agirlik": 1.96
     },
     {
       "ticker": "AYGAZ",
       "ad": "",
-      "agirlik": 1.39
-    },
-    {
-      "ticker": "ALARK",
-      "ad": "",
-      "agirlik": 1.05
+      "agirlik": 1.21
     },
     {
       "ticker": "AEFES",
       "ad": "",
-      "agirlik": 0.86
+      "agirlik": 1.15
     },
     {
-      "ticker": "ANSGR",
+      "ticker": "ALARK",
       "ad": "",
-      "agirlik": 0.5
+      "agirlik": 1.1
     },
     {
       "ticker": "TSKB",
       "ad": "",
-      "agirlik": 0.5
+      "agirlik": 0.47
     },
     {
-      "ticker": "ARASE",
+      "ticker": "ANSGR",
       "ad": "",
-      "agirlik": 0.2
+      "agirlik": 0.41
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "16 hisse satırı okundu.",
-  "kap_rapor_tarihi": "04.11.2026 18:38:04",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1a733c2b34a70",
-  "kap_son_kontrol_iso": "2026-11-30T20:13:42Z",
+  "hisse_mesaj": "15 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 17:26:15",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca1fcb99401a23723790e525f",
+  "kap_son_kontrol_iso": "2026-12-07T21:04:20Z",
   "kap_son_kontrol_tip": "pdr_guncellendi"
 }

@@ -1,6 +1,6 @@
 {
   "kod": "BIO",
-  "guncelleme": "2026-11-09T17:29:38Z",
+  "guncelleme": "2026-12-07T20:45:36Z",
   "kaynak_tefas": true,
   "unvan": "İŞ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/bio-is-portfoy-surdurulebilirlik-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -14,23 +14,18 @@
     {
       "ticker": "AYGAZ",
       "ad": "",
-      "agirlik": 4.48
+      "agirlik": 3.83
     },
     {
       "ticker": "AKBNK",
       "ad": "",
-      "agirlik": 1.08
-    },
-    {
-      "ticker": "SKBNK",
-      "ad": "",
-      "agirlik": 0.74
+      "agirlik": 1.1
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "3 hisse satırı okundu.",
-  "kap_rapor_tarihi": "06.11.2026 10:15:00",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1afafea743cda",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:07Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisse_mesaj": "2 hisse satırı okundu.",
+  "kap_rapor_tarihi": "03.12.2026 11:32:02",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a23ad60fdb528e",
+  "kap_son_kontrol_iso": "2026-12-07T20:45:36Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

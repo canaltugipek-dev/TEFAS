@@ -1,6 +1,6 @@
 {
   "kod": "YEF",
-  "guncelleme": "2026-11-30T20:13:56Z",
+  "guncelleme": "2026-12-07T21:04:48Z",
   "kaynak_tefas": true,
   "unvan": "YAPI KREDİ PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/yef-yapi-kredi-portfoy-bist-30-endeksi-hisse-senedi-fonu-hisse-senedi-yogun-fon",
@@ -14,107 +14,112 @@
     {
       "ticker": "ASELS",
       "ad": "",
-      "agirlik": 16.53
-    },
-    {
-      "ticker": "TUPRS",
-      "ad": "",
-      "agirlik": 11.88
+      "agirlik": 15.37
     },
     {
       "ticker": "BIMAS",
       "ad": "",
-      "agirlik": 10.8
+      "agirlik": 11.25
     },
     {
-      "ticker": "AKBNK",
+      "ticker": "TUPRS",
       "ad": "",
-      "agirlik": 6.76
+      "agirlik": 11.21
     },
     {
       "ticker": "THYAO",
       "ad": "",
-      "agirlik": 5.14
+      "agirlik": 6.53
+    },
+    {
+      "ticker": "AKBNK",
+      "ad": "",
+      "agirlik": 6.44
     },
     {
       "ticker": "KCHOL",
       "ad": "",
-      "agirlik": 4.03
+      "agirlik": 3.89
     },
     {
       "ticker": "YKBNK",
       "ad": "",
-      "agirlik": 3.55
-    },
-    {
-      "ticker": "ISCTR",
-      "ad": "",
-      "agirlik": 2.85
-    },
-    {
-      "ticker": "TCELL",
-      "ad": "",
-      "agirlik": 2.85
+      "agirlik": 3.34
     },
     {
       "ticker": "EREGL",
       "ad": "",
-      "agirlik": 2.81
+      "agirlik": 3.02
     },
     {
-      "ticker": "SAHOL",
+      "ticker": "ISCTR",
       "ad": "",
-      "agirlik": 2.65
-    },
-    {
-      "ticker": "GARAN",
-      "ad": "",
-      "agirlik": 2.49
+      "agirlik": 2.82
     },
     {
       "ticker": "TAVHL",
       "ad": "",
-      "agirlik": 2.45
+      "agirlik": 2.74
     },
     {
-      "ticker": "TOASO",
+      "ticker": "TCELL",
       "ad": "",
-      "agirlik": 1.86
+      "agirlik": 2.74
     },
     {
-      "ticker": "RGYAS",
+      "ticker": "GARAN",
       "ad": "",
-      "agirlik": 1.37
+      "agirlik": 2.72
     },
     {
-      "ticker": "FROTO",
+      "ticker": "SAHOL",
       "ad": "",
-      "agirlik": 1.28
-    },
-    {
-      "ticker": "SASA",
-      "ad": "",
-      "agirlik": 1.19
-    },
-    {
-      "ticker": "EKGYO",
-      "ad": "",
-      "agirlik": 1.06
-    },
-    {
-      "ticker": "TRALT",
-      "ad": "",
-      "agirlik": 1.06
-    },
-    {
-      "ticker": "SISE",
-      "ad": "",
-      "agirlik": 1.05
+      "agirlik": 2.4
     },
     {
       "ticker": "ASTOR",
       "ad": "",
-      "agirlik": 1.04
+      "agirlik": 2.22
+    },
+    {
+      "ticker": "TOASO",
+      "ad": "",
+      "agirlik": 1.77
+    },
+    {
+      "ticker": "FROTO",
+      "ad": "",
+      "agirlik": 1.31
+    },
+    {
+      "ticker": "KRDMD",
+      "ad": "",
+      "agirlik": 1.27
+    },
+    {
+      "ticker": "RGYAS",
+      "ad": "",
+      "agirlik": 1.23
+    },
+    {
+      "ticker": "PGSUS",
+      "ad": "",
+      "agirlik": 1.17
+    },
+    {
+      "ticker": "SASA",
+      "ad": "",
+      "agirlik": 1.17
+    },
+    {
+      "ticker": "TRALT",
+      "ad": "",
+      "agirlik": 1.11
+    },
+    {
+      "ticker": "EKGYO",
+      "ad": "",
+      "agirlik": 1.03
     },
     {
       "ticker": "ENKAI",
@@ -122,60 +127,50 @@
       "agirlik": 1.0
     },
     {
-      "ticker": "VAKBN",
+      "ticker": "SISE",
       "ad": "",
-      "agirlik": 0.94
+      "agirlik": 1.0
     },
     {
-      "ticker": "PGSUS",
+      "ticker": "VAKBN",
       "ad": "",
-      "agirlik": 0.91
+      "agirlik": 0.95
     },
     {
       "ticker": "MGROS",
       "ad": "",
-      "agirlik": 0.9
+      "agirlik": 0.87
     },
     {
       "ticker": "TRMET",
       "ad": "",
-      "agirlik": 0.77
-    },
-    {
-      "ticker": "PETKM",
-      "ad": "",
-      "agirlik": 0.74
-    },
-    {
-      "ticker": "KRDMD",
-      "ad": "",
-      "agirlik": 0.71
+      "agirlik": 0.81
     },
     {
       "ticker": "GUBRF",
       "ad": "",
-      "agirlik": 0.63
+      "agirlik": 0.7
     },
     {
-      "ticker": "AEFES",
+      "ticker": "PETKM",
       "ad": "",
-      "agirlik": 0.6
+      "agirlik": 0.67
     },
     {
       "ticker": "TTKOM",
       "ad": "",
-      "agirlik": 0.6
+      "agirlik": 0.59
     },
     {
-      "ticker": "DSTKF",
+      "ticker": "AEFES",
       "ad": "",
-      "agirlik": 0.23
+      "agirlik": 0.57
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "32 hisse satırı okundu.",
-  "kap_rapor_tarihi": "09.11.2026 11:37:14",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5d01a1b15afe5b0b46",
-  "kap_son_kontrol_iso": "2026-11-30T20:13:56Z",
+  "hisse_mesaj": "31 hisse satırı okundu.",
+  "kap_rapor_tarihi": "07.12.2026 15:35:58",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a25037c3e13b19",
+  "kap_son_kontrol_iso": "2026-12-07T21:04:48Z",
   "kap_son_kontrol_tip": "pdr_guncellendi"
 }

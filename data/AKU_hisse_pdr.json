@@ -1,6 +1,6 @@
 {
   "kod": "AKU",
-  "guncelleme": "2026-11-09T17:27:19Z",
+  "guncelleme": "2026-12-07T20:43:49Z",
   "kaynak_tefas": true,
   "unvan": "AK PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/aku-ak-portfoy-bist-30-endeksi-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -10,107 +10,8 @@
       "oran": 80.0
     }
   ],
-  "hisseler": [
-    {
-      "ticker": "ASELS",
-      "ad": "",
-      "agirlik": 13.69
-    },
-    {
-      "ticker": "TUPRS",
-      "ad": "",
-      "agirlik": 11.51
-    },
-    {
-      "ticker": "BIMAS",
-      "ad": "",
-      "agirlik": 9.32
-    },
-    {
-      "ticker": "THYAO",
-      "ad": "",
-      "agirlik": 5.5
-    },
-    {
-      "ticker": "AKBNK",
-      "ad": "",
-      "agirlik": 5.39
-    },
-    {
-      "ticker": "KCHOL",
-      "ad": "",
-      "agirlik": 3.94
-    },
-    {
-      "ticker": "EREGL",
-      "ad": "",
-      "agirlik": 3.28
-    },
-    {
-      "ticker": "TCELL",
-      "ad": "",
-      "agirlik": 3.22
-    },
-    {
-      "ticker": "SAHOL",
-      "ad": "",
-      "agirlik": 2.9
-    },
-    {
-      "ticker": "ENKAI",
-      "ad": "",
-      "agirlik": 1.83
-    },
-    {
-      "ticker": "SISE",
-      "ad": "",
-      "agirlik": 1.6
-    },
-    {
-      "ticker": "TAVHL",
-      "ad": "",
-      "agirlik": 1.4
-    },
-    {
-      "ticker": "FROTO",
-      "ad": "",
-      "agirlik": 1.34
-    },
-    {
-      "ticker": "SASA",
-      "ad": "",
-      "agirlik": 1.11
-    },
-    {
-      "ticker": "TOASO",
-      "ad": "",
-      "agirlik": 1.08
-    },
-    {
-      "ticker": "AEFES",
-      "ad": "",
-      "agirlik": 0.95
-    },
-    {
-      "ticker": "PGSUS",
-      "ad": "",
-      "agirlik": 0.79
-    },
-    {
-      "ticker": "PETKM",
-      "ad": "",
-      "agirlik": 0.62
-    },
-    {
-      "ticker": "GUBRF",
-      "ad": "",
-      "agirlik": 0.6
-    }
-  ],
-  "hisse_durumu": "ok",
-  "hisse_mesaj": "19 hisse satırı okundu.",
-  "kap_rapor_tarihi": "04.11.2026 17:08:20",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1a6d7bb4b563b",
-  "kap_son_kontrol_iso": "2026-11-30T20:00:57Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisseler": [],
+  "hisse_durumu": "bulunamadi",
+  "hisse_mesaj": "KAP fon kimliği bulunamadı.",
+  "kap_rapor_tarihi": null
 }

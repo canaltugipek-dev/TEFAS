@@ -1,6 +1,6 @@
 {
   "kod": "DAH",
-  "guncelleme": "2026-11-09T17:30:43Z",
+  "guncelleme": "2026-12-07T20:45:55Z",
   "kaynak_tefas": true,
   "unvan": "DENİZ PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/dah-deniz-portfoy-hisse-senedi-fonu-hisse-senedi-yogun-fon",
@@ -12,15 +12,20 @@
   ],
   "hisseler": [
     {
+      "ticker": "GARAN",
+      "ad": "",
+      "agirlik": 4.85
+    },
+    {
       "ticker": "AYGAZ",
       "ad": "",
-      "agirlik": 3.6
+      "agirlik": 3.3
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "1 hisse satırı okundu.",
-  "kap_rapor_tarihi": "02.11.2026 17:24:05",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a19be525942aa7",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:12Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisse_mesaj": "2 hisse satırı okundu.",
+  "kap_rapor_tarihi": "07.12.2026 11:00:45",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a2404729417575",
+  "kap_son_kontrol_iso": "2026-12-07T20:45:55Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

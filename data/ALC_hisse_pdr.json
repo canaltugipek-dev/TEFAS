@@ -1,6 +1,6 @@
 {
   "kod": "ALC",
-  "guncelleme": "2026-11-09T17:27:28Z",
+  "guncelleme": "2026-12-07T20:44:08Z",
   "kaynak_tefas": true,
   "unvan": "AK PORTFÖY KAR PAYI ÖDEYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/alc-ak-portfoy-kar-payi-odeyen-sirketler-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -10,122 +10,8 @@
       "oran": 80.0
     }
   ],
-  "hisseler": [
-    {
-      "ticker": "ASELS",
-      "ad": "",
-      "agirlik": 10.35
-    },
-    {
-      "ticker": "TUPRS",
-      "ad": "",
-      "agirlik": 9.59
-    },
-    {
-      "ticker": "BIMAS",
-      "ad": "",
-      "agirlik": 8.16
-    },
-    {
-      "ticker": "ENKAI",
-      "ad": "",
-      "agirlik": 4.75
-    },
-    {
-      "ticker": "AKBNK",
-      "ad": "",
-      "agirlik": 4.66
-    },
-    {
-      "ticker": "TOASO",
-      "ad": "",
-      "agirlik": 4.23
-    },
-    {
-      "ticker": "TCELL",
-      "ad": "",
-      "agirlik": 4.13
-    },
-    {
-      "ticker": "EREGL",
-      "ad": "",
-      "agirlik": 4.08
-    },
-    {
-      "ticker": "AGESA",
-      "ad": "",
-      "agirlik": 3.95
-    },
-    {
-      "ticker": "KCHOL",
-      "ad": "",
-      "agirlik": 3.61
-    },
-    {
-      "ticker": "AKSA",
-      "ad": "",
-      "agirlik": 2.98
-    },
-    {
-      "ticker": "CIMSA",
-      "ad": "",
-      "agirlik": 2.68
-    },
-    {
-      "ticker": "TABGD",
-      "ad": "",
-      "agirlik": 1.8
-    },
-    {
-      "ticker": "MAVI",
-      "ad": "",
-      "agirlik": 1.79
-    },
-    {
-      "ticker": "AYGAZ",
-      "ad": "",
-      "agirlik": 1.54
-    },
-    {
-      "ticker": "KLKIM",
-      "ad": "",
-      "agirlik": 1.33
-    },
-    {
-      "ticker": "BASGZ",
-      "ad": "",
-      "agirlik": 1.03
-    },
-    {
-      "ticker": "MEGMT",
-      "ad": "",
-      "agirlik": 1.01
-    },
-    {
-      "ticker": "CCOLA",
-      "ad": "",
-      "agirlik": 0.98
-    },
-    {
-      "ticker": "DOHOL",
-      "ad": "",
-      "agirlik": 0.85
-    },
-    {
-      "ticker": "ARDYZ",
-      "ad": "",
-      "agirlik": 0.39
-    },
-    {
-      "ticker": "APBDL",
-      "ad": "",
-      "agirlik": 0.01
-    }
-  ],
-  "hisse_durumu": "ok",
-  "hisse_mesaj": "22 hisse satırı okundu.",
-  "kap_rapor_tarihi": "04.11.2026 17:08:20",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1a6d7bbb05645",
-  "kap_son_kontrol_iso": "2026-11-30T20:00:58Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisseler": [],
+  "hisse_durumu": "bulunamadi",
+  "hisse_mesaj": "KAP fon kimliği bulunamadı.",
+  "kap_rapor_tarihi": null
 }

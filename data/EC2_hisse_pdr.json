@@ -1,6 +1,6 @@
 {
   "kod": "EC2",
-  "guncelleme": "2026-11-16T16:54:24Z",
+  "guncelleme": "2026-12-07T20:47:22Z",
   "kaynak_tefas": true,
   "unvan": "GLOBAL MD PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/ec2-global-md-portfoy-birinci-hisse-senedi-fonu-hisse-senedi-yogun-fon",
@@ -12,20 +12,15 @@
   ],
   "hisseler": [
     {
-      "ticker": "DOHOL",
-      "ad": "",
-      "agirlik": 4.79
-    },
-    {
       "ticker": "AKCNS",
       "ad": "",
-      "agirlik": 4.6
+      "agirlik": 4.27
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "2 hisse satırı okundu.",
-  "kap_rapor_tarihi": "03.11.2026 16:00:43",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1a160dfc3714d",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:22Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisse_mesaj": "1 hisse satırı okundu.",
+  "kap_rapor_tarihi": "07.12.2026 15:21:41",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a2506344f13ed5",
+  "kap_son_kontrol_iso": "2026-12-07T20:47:22Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

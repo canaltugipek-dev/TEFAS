@@ -1,6 +1,6 @@
 {
   "kod": "BIH",
-  "guncelleme": "2026-11-09T17:29:30Z",
+  "guncelleme": "2026-12-07T20:45:31Z",
   "kaynak_tefas": true,
   "unvan": "PARDUS PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
   "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/bih-pardus-portfoy-birinci-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
@@ -14,18 +14,13 @@
     {
       "ticker": "AKBNK",
       "ad": "",
-      "agirlik": 4.93
-    },
-    {
-      "ticker": "ARCLK",
-      "ad": "",
-      "agirlik": 0.11
+      "agirlik": 4.3
     }
   ],
   "hisse_durumu": "ok",
-  "hisse_mesaj": "2 hisse satırı okundu.",
-  "kap_rapor_tarihi": "05.11.2026 18:08:43",
-  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1ab1a7f971ed6",
-  "kap_son_kontrol_iso": "2026-11-30T20:01:06Z",
-  "kap_son_kontrol_tip": "yeni_yok"
+  "hisse_mesaj": "1 hisse satırı okundu.",
+  "kap_rapor_tarihi": "01.12.2026 18:12:17",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a23227a8c80e83",
+  "kap_son_kontrol_iso": "2026-12-07T20:45:31Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }
