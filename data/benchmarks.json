@@ -1,14 +1,10 @@
 {
-  "guncelleme": "2026-12-15T06:32:59",
+  "guncelleme": "2026-12-16T04:17:53",
   "bist100_ticker": "XU100.IS",
   "usdtry_ticker": "TRY=X",
   "tufe_kaynak": "manual_monthly_array",
   "series": {
     "bist100": [
-      {
-        "tarih": "2021-12-16",
-        "deger": 2278.60009766
-      },
       {
         "tarih": "2021-12-17",
         "deger": 2084.5
@@ -5003,10 +4999,6 @@
       }
     ],
     "usdtry": [
-      {
-        "tarih": "2021-12-16",
-        "deger": 14.81410027
-      },
       {
         "tarih": "2021-12-17",
         "deger": 15.66075039
@@ -10197,7 +10189,11 @@
       },
       {
         "tarih": "2026-12-15",
-        "deger": 51.24399948
+        "deger": 51.15737152
+      },
+      {
+        "tarih": "2026-12-16",
+        "deger": 51.26480103
       }
     ],
     "tufe_index": [
