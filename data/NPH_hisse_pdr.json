@@ -1,12 +1,137 @@
 {
   "kod": "NPH",
-  "guncelleme": "2026-12-15T03:35:07Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-28T17:52:18Z",
+  "kaynak_tefas": true,
+  "unvan": "NUROL PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/nph-nurol-portfoy-birinci-hisse-senedi-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "MPARK",
+      "ad": "",
+      "agirlik": 9.48
+    },
+    {
+      "ticker": "AGESA",
+      "ad": "",
+      "agirlik": 9.42
+    },
+    {
+      "ticker": "DOHOL",
+      "ad": "",
+      "agirlik": 9.34
+    },
+    {
+      "ticker": "TRGYO",
+      "ad": "",
+      "agirlik": 8.12
+    },
+    {
+      "ticker": "RONES",
+      "ad": "",
+      "agirlik": 4.78
+    },
+    {
+      "ticker": "GRSEL",
+      "ad": "",
+      "agirlik": 4.6
+    },
+    {
+      "ticker": "ANHYT",
+      "ad": "",
+      "agirlik": 4.39
+    },
+    {
+      "ticker": "ASELS",
+      "ad": "",
+      "agirlik": 4.35
+    },
+    {
+      "ticker": "BIMAS",
+      "ad": "",
+      "agirlik": 4.09
+    },
+    {
+      "ticker": "GLYHO",
+      "ad": "",
+      "agirlik": 3.81
+    },
+    {
+      "ticker": "EGGUB",
+      "ad": "",
+      "agirlik": 3.12
+    },
+    {
+      "ticker": "BETAE",
+      "ad": "",
+      "agirlik": 3.0
+    },
+    {
+      "ticker": "KRONT",
+      "ad": "",
+      "agirlik": 2.91
+    },
+    {
+      "ticker": "GRUBU",
+      "ad": "",
+      "agirlik": 2.84
+    },
+    {
+      "ticker": "KCAER",
+      "ad": "",
+      "agirlik": 2.67
+    },
+    {
+      "ticker": "SOKM",
+      "ad": "",
+      "agirlik": 1.8
+    },
+    {
+      "ticker": "BRSAN",
+      "ad": "",
+      "agirlik": 1.67
+    },
+    {
+      "ticker": "AKSGY",
+      "ad": "",
+      "agirlik": 1.58
+    },
+    {
+      "ticker": "CVK",
+      "ad": "",
+      "agirlik": 1.32
+    },
+    {
+      "ticker": "TRCAS",
+      "ad": "",
+      "agirlik": 1.21
+    },
+    {
+      "ticker": "TAVHL",
+      "ad": "",
+      "agirlik": 1.09
+    },
+    {
+      "ticker": "ARSAN",
+      "ad": "",
+      "agirlik": 0.982
+    },
+    {
+      "ticker": "MACKO",
+      "ad": "",
+      "agirlik": 0.94
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "23 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 14:47:47",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca1fcb99401a23688cd004639",
+  "kaynak_pdr_ocr": true,
+  "kap_son_kontrol_iso": "2026-12-28T17:52:18Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

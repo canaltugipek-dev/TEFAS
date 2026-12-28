@@ -1,12 +1,101 @@
 {
   "kod": "AK3",
-  "guncelleme": "2026-12-15T03:25:36Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-28T17:35:58Z",
+  "kaynak_tefas": true,
+  "unvan": "AK PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/ak3-ak-portfoy-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "TUPRS",
+      "ad": "",
+      "agirlik": 9.78
+    },
+    {
+      "ticker": "ASELS",
+      "ad": "",
+      "agirlik": 9.38
+    },
+    {
+      "ticker": "AKBNK",
+      "ad": "",
+      "agirlik": 8.54
+    },
+    {
+      "ticker": "TOASO",
+      "ad": "",
+      "agirlik": 5.73
+    },
+    {
+      "ticker": "ENKAI",
+      "ad": "",
+      "agirlik": 5.04
+    },
+    {
+      "ticker": "THYAO",
+      "ad": "",
+      "agirlik": 4.83
+    },
+    {
+      "ticker": "KCHOL",
+      "ad": "",
+      "agirlik": 4.66
+    },
+    {
+      "ticker": "BIMAS",
+      "ad": "",
+      "agirlik": 4.62
+    },
+    {
+      "ticker": "SAHOL",
+      "ad": "",
+      "agirlik": 4.4
+    },
+    {
+      "ticker": "GUBRF",
+      "ad": "",
+      "agirlik": 3.31
+    },
+    {
+      "ticker": "BRSAN",
+      "ad": "",
+      "agirlik": 3.29
+    },
+    {
+      "ticker": "CIMSA",
+      "ad": "",
+      "agirlik": 2.28
+    },
+    {
+      "ticker": "CCOLA",
+      "ad": "",
+      "agirlik": 1.98
+    },
+    {
+      "ticker": "APLIB",
+      "ad": "",
+      "agirlik": 0.02
+    },
+    {
+      "ticker": "FROTO",
+      "ad": "",
+      "agirlik": 0.01
+    },
+    {
+      "ticker": "APBDL",
+      "ad": "",
+      "agirlik": 0.01
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "16 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 16:32:56",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a236d4dc7e35ac",
+  "kap_son_kontrol_iso": "2026-12-28T17:35:58Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

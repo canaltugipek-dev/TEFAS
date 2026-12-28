@@ -1,12 +1,81 @@
 {
   "kod": "KH1",
-  "guncelleme": "2026-12-15T03:31:26Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-28T17:46:56Z",
+  "kaynak_tefas": true,
+  "unvan": "AK PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/kh1-ak-portfoy-katilim-hisse-senedi-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "ASELS",
+      "ad": "",
+      "agirlik": 9.67
+    },
+    {
+      "ticker": "TUPRS",
+      "ad": "",
+      "agirlik": 9.62
+    },
+    {
+      "ticker": "BIMAS",
+      "ad": "",
+      "agirlik": 9.49
+    },
+    {
+      "ticker": "EREGL",
+      "ad": "",
+      "agirlik": 8.61
+    },
+    {
+      "ticker": "CIMSA",
+      "ad": "",
+      "agirlik": 4.41
+    },
+    {
+      "ticker": "EKGYO",
+      "ad": "",
+      "agirlik": 4.34
+    },
+    {
+      "ticker": "GUBRF",
+      "ad": "",
+      "agirlik": 3.35
+    },
+    {
+      "ticker": "MEGMT",
+      "ad": "",
+      "agirlik": 2.21
+    },
+    {
+      "ticker": "GRSEL",
+      "ad": "",
+      "agirlik": 1.74
+    },
+    {
+      "ticker": "PETKM",
+      "ad": "",
+      "agirlik": 1.46
+    },
+    {
+      "ticker": "FONET",
+      "ad": "",
+      "agirlik": 1.05
+    },
+    {
+      "ticker": "ALTNY",
+      "ad": "",
+      "agirlik": 1.02
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "12 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 17:03:35",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a2370fabf340dc",
+  "kap_son_kontrol_iso": "2026-12-28T17:46:56Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

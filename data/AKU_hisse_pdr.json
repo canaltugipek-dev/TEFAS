@@ -1,12 +1,116 @@
 {
   "kod": "AKU",
-  "guncelleme": "2026-12-15T03:25:42Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-28T17:36:10Z",
+  "kaynak_tefas": true,
+  "unvan": "AK PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/aku-ak-portfoy-bist-30-endeksi-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "ASELS",
+      "ad": "",
+      "agirlik": 13.42
+    },
+    {
+      "ticker": "TUPRS",
+      "ad": "",
+      "agirlik": 11.67
+    },
+    {
+      "ticker": "BIMAS",
+      "ad": "",
+      "agirlik": 10.09
+    },
+    {
+      "ticker": "THYAO",
+      "ad": "",
+      "agirlik": 6.44
+    },
+    {
+      "ticker": "AKBNK",
+      "ad": "",
+      "agirlik": 4.58
+    },
+    {
+      "ticker": "KCHOL",
+      "ad": "",
+      "agirlik": 3.47
+    },
+    {
+      "ticker": "EREGL",
+      "ad": "",
+      "agirlik": 2.96
+    },
+    {
+      "ticker": "TCELL",
+      "ad": "",
+      "agirlik": 2.42
+    },
+    {
+      "ticker": "SAHOL",
+      "ad": "",
+      "agirlik": 2.39
+    },
+    {
+      "ticker": "ENKAI",
+      "ad": "",
+      "agirlik": 1.96
+    },
+    {
+      "ticker": "TAVHL",
+      "ad": "",
+      "agirlik": 1.52
+    },
+    {
+      "ticker": "TOASO",
+      "ad": "",
+      "agirlik": 1.37
+    },
+    {
+      "ticker": "SISE",
+      "ad": "",
+      "agirlik": 1.29
+    },
+    {
+      "ticker": "FROTO",
+      "ad": "",
+      "agirlik": 1.24
+    },
+    {
+      "ticker": "SASA",
+      "ad": "",
+      "agirlik": 1.05
+    },
+    {
+      "ticker": "AEFES",
+      "ad": "",
+      "agirlik": 0.87
+    },
+    {
+      "ticker": "PGSUS",
+      "ad": "",
+      "agirlik": 0.82
+    },
+    {
+      "ticker": "GUBRF",
+      "ad": "",
+      "agirlik": 0.65
+    },
+    {
+      "ticker": "PETKM",
+      "ad": "",
+      "agirlik": 0.55
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "19 hisse satırı okundu.",
+  "kap_rapor_tarihi": "02.12.2026 16:32:56",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328da1fcbb9e01a236d4ddc035c0",
+  "kap_son_kontrol_iso": "2026-12-28T17:36:10Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }

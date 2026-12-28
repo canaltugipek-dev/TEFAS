@@ -1,12 +1,146 @@
 {
   "kod": "MAC",
-  "guncelleme": "2026-12-15T03:33:16Z",
-  "kaynak_tefas": false,
-  "unvan": null,
-  "kap_link": null,
-  "varlik_dagilimi": [],
-  "hisseler": [],
-  "hisse_durumu": "bulunamadi",
-  "hisse_mesaj": "TEFAS verisi alınamadı.",
-  "kap_rapor_tarihi": null
+  "guncelleme": "2026-12-28T17:47:46Z",
+  "kaynak_tefas": true,
+  "unvan": "MARMARA CAPITAL PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+  "kap_link": "https://www.kap.org.tr/tr/fon-bilgileri/genel/mac-marmara-capital-portfoy-hisse-senedi-tl-fonu-hisse-senedi-yogun-fon",
+  "varlik_dagilimi": [
+    {
+      "tip": "Hisse Senedi",
+      "oran": 80.0
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "TABGD",
+      "ad": "",
+      "agirlik": 8.66
+    },
+    {
+      "ticker": "AEFES",
+      "ad": "",
+      "agirlik": 7.05
+    },
+    {
+      "ticker": "GLRMK",
+      "ad": "",
+      "agirlik": 5.6
+    },
+    {
+      "ticker": "AKGRT",
+      "ad": "",
+      "agirlik": 5.56
+    },
+    {
+      "ticker": "MAVI",
+      "ad": "",
+      "agirlik": 5.54
+    },
+    {
+      "ticker": "BRISA",
+      "ad": "",
+      "agirlik": 4.97
+    },
+    {
+      "ticker": "AGESA",
+      "ad": "",
+      "agirlik": 4.88
+    },
+    {
+      "ticker": "ANSGR",
+      "ad": "",
+      "agirlik": 4.46
+    },
+    {
+      "ticker": "DOAS",
+      "ad": "",
+      "agirlik": 4.35
+    },
+    {
+      "ticker": "ATAKP",
+      "ad": "",
+      "agirlik": 4.27
+    },
+    {
+      "ticker": "ASUZU",
+      "ad": "",
+      "agirlik": 4.26
+    },
+    {
+      "ticker": "ANHYT",
+      "ad": "",
+      "agirlik": 4.09
+    },
+    {
+      "ticker": "GOLTS",
+      "ad": "",
+      "agirlik": 4.09
+    },
+    {
+      "ticker": "TTRAK",
+      "ad": "",
+      "agirlik": 4.09
+    },
+    {
+      "ticker": "TBPP",
+      "ad": "",
+      "agirlik": 3.82
+    },
+    {
+      "ticker": "LOGO",
+      "ad": "",
+      "agirlik": 3.72
+    },
+    {
+      "ticker": "ECILC",
+      "ad": "",
+      "agirlik": 3.57
+    },
+    {
+      "ticker": "GSDHO",
+      "ad": "",
+      "agirlik": 3.32
+    },
+    {
+      "ticker": "ALARK",
+      "ad": "",
+      "agirlik": 3.17
+    },
+    {
+      "ticker": "ALGYO",
+      "ad": "",
+      "agirlik": 2.99
+    },
+    {
+      "ticker": "TSKB",
+      "ad": "",
+      "agirlik": 2.91
+    },
+    {
+      "ticker": "GMTAS",
+      "ad": "",
+      "agirlik": 2.14
+    },
+    {
+      "ticker": "RGYAS",
+      "ad": "",
+      "agirlik": 1.45
+    },
+    {
+      "ticker": "ISMEN",
+      "ad": "",
+      "agirlik": 0.81
+    },
+    {
+      "ticker": "ARCLK",
+      "ad": "",
+      "agirlik": 0.21
+    }
+  ],
+  "hisse_durumu": "ok",
+  "hisse_mesaj": "25 hisse satırı okundu.",
+  "kap_rapor_tarihi": "08.12.2026 15:54:01",
+  "kap_pdf_url": "https://kap.org.tr/tr/api/file/download/4028328ca1fcb99501a255b4f9b268af",
+  "kap_son_kontrol_iso": "2026-12-28T17:47:46Z",
+  "kap_son_kontrol_tip": "pdr_guncellendi"
 }
